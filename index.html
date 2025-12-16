@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riri Web</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
+<style>
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #f8d7da;
+    }
+
+    .box {
+        width: 400px;
+        height: auto;
+        background-color: #fff0f6;
+        border: 2px solid #ff6b81;
+        border-radius: 15px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        padding: 20px;
+    }
+
+    .box h1 {
+        color: #ff4757;
+        margin-bottom: 20px;
+    }
+
+    .box img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+</style>
+<body class="w-100 vh-100">
+    <div class="box">
+        <h1>Do You Love Me ?</h1>
+        <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZmo5OTJxZjZjaHN2b2Y0Y2xma3V1MWltemlvOTJvbzQzOG56MTJmYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/a692I53FP9XtvM4YCc/giphy.gif" alt="Love">
+        <div class="w-100 h-auto d-flex justify-content-center gap-4 mt-3">
+            <a href="eventjsYespage.html"><button class="btn btn-primary px-4">Yes</button></a>
+            <button onmouseover="Random()" ontouchstart="Random()" ontouchmove="Random()" id="btn-no" class="btn btn-danger">No</button>
+        </div>
+    </div>
+</body>
+<script>
+    const Random = () =>{
+        let y = Math.random()/5 * window.innerHeight;
+        let x = Math.random()/5 * window.innerWidth;
+        var btn_no = document.getElementById("btn-no");
+        btn_no.style.position = "absolute";
+        btn_no.style.left = x + "px";
+        btn_no.style.top = y + "px";
+    }
+</script>
+</html>
